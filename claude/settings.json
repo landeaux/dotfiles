@@ -150,7 +150,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "command -v osascript >/dev/null 2>&1 || exit 0; osascript -e 'display notification \"Claude Code has concluded its response\" with title \"Claude Code\"'; afplay /System/Library/Sounds/Tink.aiff &"
+            "command": "$HOME/.agents/hooks/notify-stop.sh"
           }
         ]
       }
