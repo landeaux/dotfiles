@@ -30,7 +30,6 @@
     # Agent config shared by all harnesses; each harness gets a link to the same source
     ~/.agents/AGENTS.md: agents/AGENTS.md
     ~/.agents/docs: agents/docs
-    ~/.agents/hooks: agents/hooks
     ~/.config/opencode/AGENTS.md: agents/AGENTS.md
     ~/.claude/CLAUDE.md:
       path: agents/AGENTS.md
@@ -39,12 +38,14 @@
     ~/.claude/settings.json:
       path: claude/settings.json
       force: true
+    ~/.claude/hooks: claude/hooks
     ~/.claude/keybindings.json: claude/keybindings.json
     ~/.claude/output-styles: claude/output-styles
     # Cursor only
     ~/.cursor/hooks.json:
       path: cursor/hooks.json
       force: true
+    ~/.cursor/hooks: cursor/hooks
 
     # macOS-only (GUI apps and window/keyboard management)
     ~/.config/ghostty:

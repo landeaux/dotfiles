@@ -150,7 +150,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "$HOME/.agents/hooks/notify-stop.sh"
+            "command": "$HOME/.claude/hooks/notify-stop.sh"
           }
         ]
       }

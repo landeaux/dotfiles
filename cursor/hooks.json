@@ -3,7 +3,7 @@
   "hooks": {
     "stop": [
       {
-        "command": "$HOME/.agents/hooks/notify-stop.sh"
+        "command": "./hooks/notify-stop.sh"
       }
     ]
   }
